@@ -1,6 +1,6 @@
 YouTube: v21.39.525
 YT Music: v9.40.51
   
-Patches: MorpheApp/AnddeaPatches-v1.56.0.mpp
+Patches: MorpheApp/AnddeaPatches-v1.58.0.mpp
 
-[Changelog](https://github.com/anddea/revanced-patches/releases/tag/v1.56.0)
+[Changelog](https://github.com/anddea/revanced-patches/releases/tag/v1.58.0)
